@@ -1,7 +1,7 @@
 # home
 
 ## deployメモ
-1. scratch組織作成
+1. scratch組織作成 "**-d 30**"をつけ忘れないように。
 1. 組織のデフォルト言語を「英語」に変更#2
 1. sfdx force:source:push
 1. 組織のデフォルト言語を「日本語」に戻す
