@@ -11,3 +11,12 @@
 1. アプリケーションマネージャから「ナビゲーション項目」として「レポート」を追加
 1. プロジェクトのページレイアウトで、関連リストに「Allocations」を追加。表示項目は「AllocationName」「Resource」「Status」「StartDate」「EndDate」とし、並び替え項目は「Resource」を選択する。
 1. Project__cの「編集ページ」から、デフォルトの関連リストを「関連」に変更。。関連リストを「拡張リスト」に変更。
+
+---
+
+https://medium.com/appiphony-llc/gantt-chart-for-resource-allocations-built-with-lightning-web-components-a9cea89579a7
+↑大本のページのdeploy手順はスクラッチ組織向け。trailheadのハンズオン組織等にdeployしようとするとエラーが発生する。
+↓のコマンドを使うことでうまくいく。
+
+sfdx force:source:deploy -p "force-app"
+
