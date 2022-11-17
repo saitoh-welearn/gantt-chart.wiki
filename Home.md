@@ -7,6 +7,7 @@
 1. 組織のデフォルト言語を「日本語」に戻す
 1. デモ用ユーザアカウント作成
 1. 必要に応じて、ProfileにログインIPアドレスを設定する（確認コードが送信されないように
+1. Resource__c.status__c の項目レベルセキュリティが未設定なので、設定する。
 1. データローダでデモデータをUpsertする。OwenerIdはデモユーザのユーザに変更してからUpsertする。（Auto-MatchでIdはマッピング外す）
 1. アプリケーションマネージャから「ナビゲーション項目」として「レポート」を追加
 1. プロジェクトのページレイアウトで、関連リストに「Allocations」を追加。表示項目は「AllocationName」「Resource」「Status」「StartDate」「EndDate」とし、並び替え項目は「Resource」を選択する。
